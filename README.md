@@ -1,249 +1,265 @@
 # Mediroza General Hospital – Web Application Security Assessment
 
-![Networkwalks Logo](networkwalks-logo.png)
+![Networkwalks Logo](./networkwalks-logo.png)
 
-**Networkwalks | Week 4 Cybersecurity Project | Batch B083**
+**Networkwalks Cybersecurity Training – Week 4**  
+**Batch:** B083  
+**Project:** Web Application Security Assessment  
+**Target:** Mediroza General Hospital  
+**Assessment Approach:** Black-Box Security Assessment  
+**Report Author:** Nizamaddeen Umar
 
-![Assessment](https://img.shields.io/badge/Assessment-Black--Box%20Security%20Assessment-blue)
-![Report](https://img.shields.io/badge/Report-Final%20Documentation-success)
-![Classification](https://img.shields.io/badge/Classification-Educational%20Project-orange)
+---
 
 ## 1. Project Overview
 
-This repository documents the Networkwalks Week 4 cybersecurity project, focusing on a black-box web application security assessment of **Mediroza General Hospital**.
+This project documents a web application security assessment of the Mediroza General Hospital website, conducted as part of the Networkwalks Week 4 cybersecurity training programme.
 
-The project examines the security of a hospital web application through reconnaissance, patient portal observation, PDF document review, metadata inspection, and analysis of reported security weaknesses.
+The assessment focused on reviewing the publicly accessible web application, observing its authentication interface, examining available resources, reviewing PDF document metadata, and documenting potential security weaknesses.
 
-The work also considers the potential confidentiality implications of exposed documents and legacy database backup material.
+The main objective was to identify potential security risks, understand their implications, and recommend appropriate measures to improve the confidentiality, integrity, and availability of information handled by the web application.
 
-The repository contains the project report and selected, redacted screenshots supporting the assessment activities.
+This repository contains the assessment report and selected supporting screenshots.
 
 ## 2. Assessment Information
 
-| Item | Details |
+| Item | Description |
 |---|---|
-| Project | Networkwalks Week 4 |
-| Target Organisation | Mediroza General Hospital |
-| Target Website | https://medirozahospital.com |
-| Assessment Type | Black-Box Web Application Security Assessment |
-| Assessment Scope | Target domain only |
-| Duration | Five days, as specified in the assignment |
-| Methodological Reference | OWASP Web Security Testing Guide |
-| Programme | Networkwalks |
+| Project | Mediroza General Hospital Web Application Security Assessment |
+| Programme | Networkwalks Cybersecurity Training |
+| Week | Week 4 |
 | Batch | B083 |
-| Prepared By | Nizamaddeen Umar |
-| Report Version | 1.0 |
+| Assessment Type | Black-Box Web Application Security Assessment |
+| Target | `https://medirozahospital.com` |
+| Report Author | Nizamaddeen Umar |
+| Report Formats | Microsoft Word and PDF |
 
 ## 3. Assessment Objectives
 
-The project focused on the following objectives:
+The assessment aimed to:
 
-- Review publicly available domain and DNS information.
-- Observe the patient portal and its authentication behaviour.
-- Examine the three laboratory PDF reports supplied in the assignment.
-- Review PDF metadata for possible information disclosure.
-- Examine the reported exposure of legacy database backup material.
-- Identify potential security and confidentiality risks.
-- Document findings and recommend appropriate security improvements.
+- Review the publicly accessible web application.
+- Observe the patient portal and authentication interface.
+- Identify potential information disclosure risks.
+- Examine accessible document resources and PDF metadata.
+- Document reported web application security weaknesses.
+- Evaluate the potential impact of identified issues.
+- Recommend practical security improvements.
 
 ## 4. Scope and Rules of Engagement
 
-The assessment scope was limited to:
+The assessment was based on the scope described in the Networkwalks training assignment.
 
-`medirozahospital.com`
+The target was the Mediroza General Hospital web application.
 
-The assignment specified the following restrictions:
+The documented assessment activities focused on the target website and the evidence collected during the exercise.
 
-- No social engineering.
-- No Denial-of-Service testing.
-- No testing outside the agreed scope.
-- Written authorisation was stated in the assignment materials.
+The following activities were outside the intended scope:
 
-The assessment documentation covers reconnaissance, application observation, document analysis, reported vulnerability identification, and reporting.
+- Social engineering.
+- Denial-of-service testing.
+- Testing unrelated third-party systems.
+- Accessing or disclosing information beyond the authorised assessment scope.
+
+**Ethical consideration:** Security testing must only be conducted with appropriate written authorisation. Sensitive patient records, employee information, credentials, and database contents must not be publicly distributed.
 
 ## 5. Assessment Methodology
 
-The project followed five broad assessment phases.
+The project followed a structured assessment process.
 
-### Phase 1 – Passive Reconnaissance
+### Phase 1: Reconnaissance
 
-Review of publicly available information, including:
+Initial information gathering was conducted to understand the target website and its publicly available infrastructure.
 
-- WHOIS information.
-- DNS A records.
-- DNS MX records.
-- DNS NS records.
-- Public domain and hosting information.
+Activities included reviewing publicly available domain information and identifying relevant website entry points.
 
-### Phase 2 – Active Reconnaissance
+### Phase 2: Web Application Observation
 
-The project materials document:
+The website and patient portal interfaces were reviewed to understand their visible functionality and authentication behaviour.
 
-- Service and technology identification.
-- Website inspection.
-- Review of publicly accessible resources.
-- Examination of relevant application paths.
+### Phase 3: Document and Metadata Review
 
-### Phase 3 – Vulnerability Identification
+Available PDF-related evidence was examined, including document metadata, to identify potential information disclosure concerns.
 
-The assessment reviewed or documented concerns involving:
+### Phase 4: Security Findings Documentation
 
-- Patient portal authentication.
-- Username enumeration.
-- Reported SQL injection weakness.
-- PDF document protection.
-- PDF metadata disclosure.
-- Directory listing.
-- Database backup exposure.
+The observations and reported weaknesses were organised into findings, considering their potential implications for application security and information confidentiality.
 
-### Phase 4 – Impact Assessment
+### Phase 5: Recommendations
 
-The reported findings were considered in relation to potential risks to:
+Security recommendations were developed to address the reported weaknesses and improve the overall security posture of the application.
 
-- Patient confidentiality.
-- Employee information.
-- Organisational records.
-- Application and database security.
+## 6. Tools and Technologies
 
-### Phase 5 – Reporting and Remediation
-
-The final phase involved documenting the reported findings, assessing their potential impact, and recommending corrective security measures.
-
-## 6. Tools Documented
-
-| Tool | Documented Purpose |
+| Tool / Technology | Purpose |
 |---|---|
-| Nmap | Network service identification |
-| WAFW00F | Web Application Firewall detection |
-| WhatWeb | Website technology fingerprinting |
-| Gobuster | Directory and file enumeration |
-| Burp Suite | HTTP traffic analysis |
-| cURL | HTTP response and header inspection |
+| Web Browser | Website and portal observation |
+| WHOIS | Domain registration information review |
+| DNS Utilities | Public DNS information review |
 | ExifTool | PDF metadata examination |
-| PDF analysis utilities | Document protection assessment |
-| John the Ripper | Offline password-security analysis |
-| Web Browser | Manual application inspection |
+| Kali Linux | Security assessment environment |
+| Microsoft Word | Report preparation |
+| GitHub | Project documentation and version control |
 
-## 7. Evidence and Screenshots
+## 7. Reported Security Findings
 
-The following images provide selected supporting evidence from the project. Screenshots containing confidential patient, employee, or internal information must be redacted before publication.
+The assessment report documents the following seven security findings.
 
-### 7.1 Patient Portal
-
-![Patient Portal](01-patient-portal.png)
-
-*Figure 1. Patient portal displaying laboratory report entries.*
-
-### 7.2 Downloads Directory
-
-![Downloads Directory](02-downloads-directory.png)
-
-*Figure 2. Project Downloads directory showing the laboratory PDF files.*
-
-### 7.3 PDF Metadata Inspection
-
-**Laboratory Report 1**
-
-![Metadata Report 1](03-report1-metadata.png)
-
-**Laboratory Report 2**
-
-![Metadata Report 2](04-report2-metadata.png)
-
-**Laboratory Report 3**
-
-![Metadata Report 3](05-report3-metadata.png)
-
-*Figures 3–5. PDF metadata inspection evidence. Confidential metadata values should remain redacted.*
-
-### 7.4 Laboratory Report Previews
-
-**Report Preview 1**
-
-![Laboratory Report 1](06-lab-report-preview-1.png)
-
-**Report Preview 2**
-
-![Laboratory Report 2](07-lab-report-preview-2.png)
-
-**Report Preview 3**
-
-![Laboratory Report 3](08-lab-report-preview-3.png)
-
-*Figures 6–8. Redacted laboratory report previews. Patient identities and clinical information are not published.*
-
-## 8. Summary of Reported Findings
-
-The assignment solution and assessment report document seven principal findings.
-
-| No. | Finding | Proposed Severity |
-|---:|---|---|
+| No. | Finding | Reported Severity |
+|---|---|---|
 | 1 | Username Enumeration | Medium |
 | 2 | SQL Injection / Authentication Weakness | Critical |
 | 3 | Laboratory Report Access and Protection | High |
 | 4 | Weak PDF Password Protection | High |
-| 5 | Sensitive PDF Metadata | Medium |
+| 5 | Sensitive PDF Metadata Exposure | Medium |
 | 6 | Directory Listing / Legacy Directory Exposure | High |
 | 7 | Exposed Database Backup | Critical |
 
-**Note:** These are qualitative severity ratings presented in the project report. They are not independently validated CVSS scores or confirmation that the vulnerabilities remain present.
+*Note: These are qualitative severity assessments documented in the project report. They are not independently verified CVSS scores.*
 
-## 9. Database Backup Exposure – Security Implications
+### 7.1 Username Enumeration
 
-The supplied assignment evidence included a SQL backup extract describing internal staff and shareholder database tables.
+The authentication interface was reported to provide different responses depending on the submitted username.
 
-The database structure indicated that the records included categories of information such as:
+**Potential impact:** Different authentication responses may allow an unauthorised person to determine whether particular usernames exist.
 
-- Staff names and job titles.
-- Departments and contact information.
-- National identification fields.
-- Monthly salary information.
-- Shareholder names and shareholding details.
+**Recommendation:** Use consistent authentication error messages, apply rate limiting, and monitor repeated unsuccessful login attempts.
 
-The presence of these fields in the supplied backup material illustrates the potential consequences of inadequate backup protection.
+### 7.2 SQL Injection / Authentication Weakness
 
-For confidentiality reasons, the actual SQL backup, personal records, and sensitive values are deliberately excluded from this repository.
+An SQL injection or authentication weakness was reported in the assignment findings.
 
-## 10. Remediation Recommendations
+**Potential impact:** If confirmed, this type of weakness may affect authentication security and expose application data.
 
-The project recommends the following security improvements.
+**Recommendation:** Use parameterised queries, secure database access practices, server-side input validation, and appropriate database privileges.
 
-### Immediate Priorities
+### 7.3 Laboratory Report Access and Protection
 
-- Replace unsafe database queries with parameterised queries and prepared statements.
-- Remove sensitive database backups from publicly accessible locations.
-- Review relevant access logs.
-- Disable detailed database error messages in production.
+The project documented concerns relating to access and protection of laboratory report resources.
 
-### Short-Term Priorities
+**Potential impact:** Inadequately protected medical documents may expose confidential patient information.
 
-- Use consistent authentication error messages.
-- Introduce authentication rate limiting.
-- Strengthen PDF document protection.
-- Ensure patients can access only their own reports.
-- Remove unnecessary metadata from documents.
+**Recommendation:** Enforce server-side authorisation checks, restrict access to patient-specific records, and apply secure document storage and delivery controls.
 
-### Medium- and Long-Term Improvements
+### 7.4 Weak PDF Password Protection
 
-- Disable directory listing.
-- Apply least-privilege database and application permissions.
-- Implement multi-factor authentication for sensitive accounts.
-- Establish secure backup storage and retention procedures.
-- Conduct regular authorised security assessments.
-- Maintain incident-response and security-monitoring procedures.
+Weak PDF password protection was reported as a security concern.
 
-## 11. Project Reports
+**Potential impact:** Inadequately protected documents may be vulnerable to unauthorised access or disclosure.
 
-The repository includes the final assessment documentation in two formats.
+**Recommendation:** Do not rely on PDF passwords as the primary access-control mechanism. Protect documents through server-side authentication and authorisation.
 
-- [View the Word Report](Mediroza_Hospital_Penetration_Test_Report_B083.docx)
-- [View the PDF Report](Mediroza_Hospital_Penetration_Test_Report_B083.pdf)
+### 7.5 Sensitive PDF Metadata Exposure
 
-The reports contain the assessment narrative, methodology, findings, evidence figures, risk discussion, and remediation recommendations.
+The project included metadata examination of selected PDF documents.
 
-## 12. Repository Structure
+**Potential impact:** Document metadata may reveal unnecessary information about document creation, software, authorship, or internal processes.
 
-All project files are organised directly in the repository root.
+**Recommendation:** Review document metadata before publication and remove unnecessary internal information.
+
+### 7.6 Directory Listing / Legacy Directory Exposure
+
+The assessment documented a reported directory listing or legacy directory exposure issue.
+
+**Potential impact:** Unintended directory access may reveal filenames, document locations, or resources that should not be publicly accessible.
+
+**Recommendation:** Disable directory indexing, remove unnecessary legacy resources, and restrict access to sensitive directories.
+
+### 7.7 Exposed Database Backup
+
+An exposed database backup was reported in the project findings.
+
+**Potential impact:** An accessible database backup may expose sensitive organisational information and create significant confidentiality risks.
+
+**Recommendation:** Remove database backups from publicly accessible directories, restrict backup access, encrypt backups, and establish secure backup retention procedures.
+
+## 8. Evidence and Screenshots
+
+The following screenshots provide visual supporting evidence for the observations documented in this assessment.
+
+### 8.1 Patient Portal Dashboard
+
+![Figure 1 – Patient Portal Dashboard](./Dashboard.PNG)
+
+*Figure 1: Patient portal dashboard interface.*
+
+### 8.2 Downloads Directory Observation
+
+![Figure 2 – Downloads Directory](./decripted%20Pdfs.PNG)
+
+*Figure 2: Downloads directory observation.*
+
+### 8.3 PDF Metadata Examination
+
+The following screenshots document the metadata examination of the selected PDF files.
+
+**Metadata – Patient Report 1**
+
+![Figure 3 – Metadata Patient Report 1](./Meta%20Patient_report_1.PNG)
+
+*Figure 3: Metadata examination of Patient Report 1.*
+
+**Metadata – Patient Report 2**
+
+![Figure 4 – Metadata Patient Report 2](./Meta%20Patient_report_2.PNG)
+
+*Figure 4: Metadata examination of Patient Report 2.*
+
+**Metadata – Patient Report 3**
+
+![Figure 5 – Metadata Patient Report 3](./Meta%20Patient_report_3.PNG)
+
+*Figure 5: Metadata examination of Patient Report 3.*
+
+### 8.4 Laboratory Report Evidence
+
+The following images provide supporting visual evidence relating to the laboratory report documents.
+
+**Patient Report 1**
+
+![Figure 6 – Patient Report 1](./Patient_report_1.PNG)
+
+*Figure 6: Patient Report 1 evidence.*
+
+**Patient Report 2**
+
+![Figure 7 – Patient Report 2](./Patient_report_2.PNG)
+
+*Figure 7: Patient Report 2 evidence.*
+
+**Patient Report 3**
+
+![Figure 8 – Patient Report 3](./Patient_report_3.PNG)
+
+*Figure 8: Patient Report 3 evidence.*
+
+## 9. Recommendations Summary
+
+The following measures are recommended:
+
+1. Implement secure authentication and consistent error handling.
+2. Use parameterised database queries.
+3. Enforce server-side authorisation for patient records.
+4. Protect medical documents through appropriate access controls.
+5. Remove unnecessary sensitive PDF metadata before publication.
+6. Disable directory indexing and remove exposed legacy resources.
+7. Store database backups outside publicly accessible web directories.
+8. Apply regular security reviews and vulnerability assessments.
+9. Monitor application logs for suspicious access attempts.
+10. Establish procedures for protecting confidential information.
+
+## 10. Project Reports
+
+The complete assessment report is available in two formats:
+
+- **Microsoft Word:** `Mediroza_Hospital_Penetration_Test_Report_B083 (3).docx`
+- **PDF:** `Mediroza_Hospital_Penetration_Test_Report_B083 (3).pdf`
+
+The reports provide the detailed assessment discussion, findings, supporting evidence, and recommendations.
+
+## 11. Repository Structure
+
+The repository contains the assessment report, supporting screenshots, and project documentation.
 
 ```text
 Networkwalks-Week4-Mediroza-Assessment/
@@ -251,47 +267,51 @@ Networkwalks-Week4-Mediroza-Assessment/
 ├── README.md
 ├── networkwalks-logo.png
 │
-├── Mediroza_Hospital_Penetration_Test_Report_B083.docx
-├── Mediroza_Hospital_Penetration_Test_Report_B083.pdf
+├── Mediroza_Hospital_Penetration_Test_Report_B083 (3).docx
+├── Mediroza_Hospital_Penetration_Test_Report_B083 (3).pdf
 │
-├── 01-patient-portal.png
-├── 02-downloads-directory.png
-├── 03-report1-metadata.png
-├── 04-report2-metadata.png
-├── 05-report3-metadata.png
-├── 06-lab-report-preview-1.png
-├── 07-lab-report-preview-2.png
-└── 08-lab-report-preview-3.png
+├── Dashboard.PNG
+├── decripted Pdfs.PNG
+│
+├── Meta Patient_report_1.PNG
+├── Meta Patient_report_2.PNG
+├── Meta Patient_report_3.PNG
+│
+├── Patient_report_1.PNG
+├── Patient_report_2.PNG
+└── Patient_report_3.PNG
 ```
 
-## 13. Ethical Considerations and Confidentiality
+## 12. Ethical Considerations and Confidentiality
 
-This repository is intended for educational and cybersecurity documentation purposes.
+This project was prepared for cybersecurity learning and assessment documentation.
 
-The original assignment materials contain confidential patient and employee information. Therefore:
+All security assessment activities must be performed within an explicitly authorised scope. Findings should be communicated responsibly to the appropriate system owner.
 
-- Patient names, identifiers, and medical results must not be published.
-- Employee personal information and national identification details must be excluded.
-- Salaries and shareholder records must not be reproduced.
-- Passwords, credentials, and confidential database contents must not be uploaded.
-- Screenshots must be reviewed and redacted before publication.
-- Only evidence authorised for sharing should be included.
+Because the project concerns a healthcare environment, patient confidentiality and the protection of personal information are particularly important.
 
-The raw SQL backup and unredacted laboratory reports are intentionally excluded.
+The repository must not contain:
 
-## 14. Disclaimer
+- Unredacted patient medical records.
+- Patient names or identifying information.
+- Passwords, credentials, or authentication secrets.
+- Staff national identification numbers or private contact information.
+- Confidential shareholder or employee records.
+- Raw database backups or sensitive database extracts.
 
-This repository documents the project activities and findings as presented in the supplied assignment materials.
+Only appropriately redacted evidence should be shared.
 
-The reported vulnerabilities and severity ratings have not been independently validated through a current retest. This repository does not establish the current security condition of the target website.
+## 13. Disclaimer
 
-The project does not imply an affiliation with or endorsement by Mediroza General Hospital.
+This repository documents a cybersecurity training project. The findings and severity ratings represent the observations and reported results recorded in the accompanying assessment report.
+
+They should not be interpreted as confirmation that every reported issue has been independently reproduced, validated, or remains present.
+
+The project is intended for educational and responsible security assessment purposes only.
 
 ---
 
-**Project:** Networkwalks Week 4 – Web Application Security Assessment  
-**Programme:** Networkwalks  
-**Batch:** B083  
 **Prepared by:** Nizamaddeen Umar  
-**Report Version:** 1.0  
-**Classification:** Educational Project Documentation
+**Programme:** Networkwalks Cybersecurity Training  
+**Batch:** B083  
+**Project:** Week 4 – Mediroza General Hospital Web Application Security Assessment
